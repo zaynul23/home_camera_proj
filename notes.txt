@@ -1,0 +1,7 @@
+use cuda dlib (must build)
+use cuda opencv 
+
+
+maybe the index locs of the names of the cams in the name lsit is the same as the indexing
+
+used by videocapture(index_num)
